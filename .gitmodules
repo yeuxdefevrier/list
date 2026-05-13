@@ -1,0 +1,3 @@
+[submodule "reactt"]
+	path = reactt
+	url = https://github.com/yeuxdefevrier/reactt
