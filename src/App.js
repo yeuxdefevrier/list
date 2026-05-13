@@ -1,3 +1,19 @@
+import React from "react";
+import Header from "./Header";
+import ShoppingList from "./ShoppingList";
+import "./App.css";
+
+function App() {
+  return (
+    <div>
+      <Header />
+      <ShoppingList />
+    </div>
+  );
+}
+
+export default App;
+
 import logo from './logo.svg';
 import './App.css';
 
